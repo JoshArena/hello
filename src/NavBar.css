@@ -1,0 +1,54 @@
+:root {
+    --nav-height: 64px;
+  }
+
+  .nav-wrapper {
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+    z-index:100;
+    background:#efefef;
+    border-bottom:1px dashed #c7c7c7;
+  }
+
+  .nav{
+    max-width: 1400px;
+    margin: 0 auto;
+    height: var(--nav-height);
+    padding-left: 40px;
+    padding-right: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .nav-logo{
+    width:24px;
+    height:24px;
+    fill:none;
+    fit:contain;
+  }
+  
+  .nav ul {
+    display: flex;              /* line items up horizontally */
+    list-style: none;           /* remove default bullets */
+    margin: 0;                  /* remove default spacing */
+    padding: 0;
+    gap: 24px;                      /* space between each link */
+  }
+
+  .nav ul li a {
+    text-decoration: none;   /* removes underline */
+    color: #333333;             /* sets dark gray link color */
+    font-weight: 500;
+    font-family: Inter, sans-serif;
+    font-size: 16px;      
+      /* optional: make them a bit bolder */
+  }
+
+  .nav ul li a:hover {
+    color: #000;             /* darker on hover */           /* subtle feedback */
+  }
